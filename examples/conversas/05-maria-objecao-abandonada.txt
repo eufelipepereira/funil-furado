@@ -1,0 +1,4 @@
+[21/12/2026, 16:02:11] Maria: Oi, quanto custa o conjunto de alfaiataria?
+[21/12/2026, 16:10:45] Loja da Ana: Oi, Maria! O conjunto sai por R$ 249,90.
+[21/12/2026, 16:14:02] Maria: Nossa, tá caro pra mim agora. Vou pensar e depois eu vejo.
+[21/12/2026, 16:20:30] Loja da Ana: Entendo, Maria. Qualquer coisa é só chamar!

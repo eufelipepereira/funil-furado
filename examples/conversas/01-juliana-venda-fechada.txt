@@ -1,0 +1,9 @@
+22/12/2026 10:02 - As mensagens e ligações são protegidas com a criptografia de ponta a ponta.
+22/12/2026 10:02 - Juliana: Oi! Vi o vestido florido no Instagram, ainda tem no M?
+22/12/2026 10:05 - Loja da Ana: Oi, Juliana! Tem sim, no M e no G. Sai por R$ 119,90.
+22/12/2026 10:07 - Juliana: Quero o M. Vocês entregam no centro?
+22/12/2026 10:09 - Loja da Ana: Entregamos sim, taxa de R$ 8,00. Me passa teu endereço que já separo.
+22/12/2026 10:12 - Juliana: Rua das Flores, 123, centro. Meu endereço de entrega é esse.
+22/12/2026 10:13 - Loja da Ana: Perfeito! Te mando a chave Pix pra fechar.
+22/12/2026 10:20 - Juliana: Pix pago! Te mandei o comprovante aí.
+22/12/2026 10:24 - Loja da Ana: Pagamento confirmado, pedido confirmado! Sai pra entrega hoje à tarde. Obrigada!
