@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Funil Furado — Loja da Ana</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+         margin: 0; background: #f6f8fa; color: #1f2328; }
+  main { max-width: 980px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { margin: 0 0 4px; font-size: 28px; }
+  .sub { color: #57606a; margin: 0 0 24px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 12px; margin-bottom: 24px; }
+  .card { background: #fff; border: 1px solid #d0d7de; border-radius: 12px;
+           padding: 16px; }
+  .card .num { font-size: 26px; font-weight: 700; }
+  .card .lbl { color: #57606a; font-size: 13px; margin-top: 2px; }
+  .card.alerta .num { color: #cf222e; }
+  section { background: #fff; border: 1px solid #d0d7de; border-radius: 12px;
+             padding: 20px; margin-bottom: 20px; }
+  h2 { margin: 0 0 14px; font-size: 19px; }
+  .bar-row { display: flex; align-items: center; gap: 10px; margin: 7px 0; }
+  .bar-label { width: 200px; font-size: 14px; }
+  .bar-track { flex: 1; background: #eaeef2; border-radius: 6px; height: 16px; }
+  .bar-fill { display: block; height: 16px; border-radius: 6px; min-width: 2px; }
+  .bar-count { width: 32px; text-align: right; font-weight: 600; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #eaeef2;
+            vertical-align: top; }
+  th { color: #57606a; font-size: 12px; text-transform: uppercase;
+        letter-spacing: .04em; }
+  .chip { color: #fff; border-radius: 999px; padding: 2px 10px; font-size: 12px;
+           font-weight: 600; white-space: nowrap; }
+  .nota { color: #57606a; font-size: 13px; line-height: 1.5; }
+  footer { color: #57606a; font-size: 13px; text-align: center; }
+</style>
+</head>
+<body>
+<main>
+  <h1>🕳️ Funil Furado — Loja da Ana</h1>
+  <p class="sub">8 conversas analisadas · última mensagem em 23/12/2026 15:18 ·
+     análise 100% local, nenhuma conversa saiu deste computador</p>
+
+  <div class="cards">
+    <div class="card alerta"><div class="num">6</div>
+      <div class="lbl">vazamentos encontrados</div></div>
+    <div class="card alerta"><div class="num">R$ 144,00</div>
+      <div class="lbl">valor vazado estimado*</div></div>
+    <div class="card"><div class="num">25%</div>
+      <div class="lbl">clientes sem resposta</div></div>
+    <div class="card"><div class="num">8 min</div>
+      <div class="lbl">tempo mediano de 1ª resposta</div></div>
+    <div class="card"><div class="num">1</div>
+      <div class="lbl">vendas fechadas</div></div>
+  </div>
+
+  <section>
+    <h2>Para onde as vendas escaparam</h2>
+    
+        <div class="bar-row">
+          <span class="bar-label">Venda fechada</span>
+          <span class="bar-track"><span class="bar-fill"
+            style="width:50%;background:#1a7f37"></span></span>
+          <span class="bar-count">1</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">Cliente sem resposta</span>
+          <span class="bar-track"><span class="bar-fill"
+            style="width:100%;background:#cf222e"></span></span>
+          <span class="bar-count">2</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">Objeção abandonada</span>
+          <span class="bar-track"><span class="bar-fill"
+            style="width:50%;background:#bc4c00"></span></span>
+          <span class="bar-count">1</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">Orçamento sem follow-up</span>
+          <span class="bar-track"><span class="bar-fill"
+            style="width:50%;background:#9a6700"></span></span>
+          <span class="bar-count">1</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">Fora do horário</span>
+          <span class="bar-track"><span class="bar-fill"
+            style="width:50%;background:#8250df"></span></span>
+          <span class="bar-count">1</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">Resposta lenta</span>
+          <span class="bar-track"><span class="bar-fill"
+            style="width:50%;background:#0969da"></span></span>
+          <span class="bar-count">1</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">Em aberto</span>
+          <span class="bar-track"><span class="bar-fill"
+            style="width:50%;background:#57606a"></span></span>
+          <span class="bar-count">1</span>
+        </div>
+    <p class="nota">*Estimativa: 6 vazamentos × ticket médio de
+    R$ 80,00 × 30% de conversão
+    assumida = R$ 144,00 (teto bruto de
+    R$ 480,00 se todos fechassem). É uma estimativa
+    para dimensionar o problema, não receita comprovada.</p>
+  </section>
+
+  <section>
+    <h2>📞 Quem chamar de volta</h2>
+    <table>
+      <tr><th>Cliente</th><th>Situação</th><th>Última mensagem</th><th>Parou</th><th>Sinais</th></tr>
+      
+        <tr>
+          <td><strong>Fernanda</strong></td>
+          <td><span class="chip" style="background:#cf222e">Cliente sem resposta</span></td>
+          <td>É minha! Me passa a chave Pix que já pago agora.</td>
+          <td>há 5h</td>
+          <td>última mensagem do cliente sem resposta, pediu Pix</td>
+        </tr>
+        <tr>
+          <td><strong>Carlos</strong></td>
+          <td><span class="chip" style="background:#cf222e">Cliente sem resposta</span></td>
+          <td>Alguém aí? Queria saber o preço e se tem no GG.</td>
+          <td>há 2 dias</td>
+          <td>loja nunca respondeu, perguntou preço</td>
+        </tr>
+        <tr>
+          <td><strong>Maria</strong></td>
+          <td><span class="chip" style="background:#bc4c00">Objeção abandonada</span></td>
+          <td>Nossa, tá caro pra mim agora. Vou pensar e depois eu vejo.</td>
+          <td>há 1 dia</td>
+          <td>objeção sem contorno da loja, preço enviado e conversa morreu sem follow-up, perguntou preço</td>
+        </tr>
+        <tr>
+          <td><strong>Beatriz</strong></td>
+          <td><span class="chip" style="background:#57606a">Em aberto</span></td>
+          <td>A verde é linda. Tem no tamanho G?</td>
+          <td>há 1 min</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td><strong>Lúcia</strong></td>
+          <td><span class="chip" style="background:#0969da">Resposta lenta</span></td>
+          <td>Ótimo, obrigada! Vou passar aí amanhã.</td>
+          <td>há 1h</td>
+          <td>primeira resposta em 215 min (limite: 60 min)</td>
+        </tr>
+        <tr>
+          <td><strong>Paulo</strong></td>
+          <td><span class="chip" style="background:#8250df">Fora do horário</span></td>
+          <td>Beleza, passo aí hoje pra provar então.</td>
+          <td>há 5h</td>
+          <td>primeira resposta em 624 min (limite: 60 min), chegou fora do horário e só foi atendido depois</td>
+        </tr>
+        <tr>
+          <td><strong>Roberto</strong></td>
+          <td><span class="chip" style="background:#9a6700">Orçamento sem follow-up</span></td>
+          <td>Boa tarde, vocês têm calça jeans masculina 42?</td>
+          <td>há 3 dias</td>
+          <td>preço enviado e conversa morreu sem follow-up</td>
+        </tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Todas as conversas</h2>
+    <table>
+      <tr><th>Cliente</th><th>Status</th><th>Msgs</th><th>1ª resposta</th><th>Sinais</th></tr>
+      
+        <tr>
+          <td>Juliana</td>
+          <td><span class="chip" style="background:#1a7f37">Venda fechada</span></td>
+          <td>8</td>
+          <td>3 min</td>
+          <td>sinal de venda fechada, pediu Pix, perguntou de entrega/endereço</td>
+        </tr>
+        <tr>
+          <td>Carlos</td>
+          <td><span class="chip" style="background:#cf222e">Cliente sem resposta</span></td>
+          <td>2</td>
+          <td>—</td>
+          <td>loja nunca respondeu, perguntou preço</td>
+        </tr>
+        <tr>
+          <td>Fernanda</td>
+          <td><span class="chip" style="background:#cf222e">Cliente sem resposta</span></td>
+          <td>3</td>
+          <td>5 min</td>
+          <td>última mensagem do cliente sem resposta, pediu Pix</td>
+        </tr>
+        <tr>
+          <td>Roberto</td>
+          <td><span class="chip" style="background:#9a6700">Orçamento sem follow-up</span></td>
+          <td>3</td>
+          <td>8 min</td>
+          <td>preço enviado e conversa morreu sem follow-up</td>
+        </tr>
+        <tr>
+          <td>Maria</td>
+          <td><span class="chip" style="background:#bc4c00">Objeção abandonada</span></td>
+          <td>4</td>
+          <td>9 min</td>
+          <td>objeção sem contorno da loja, preço enviado e conversa morreu sem follow-up, perguntou preço</td>
+        </tr>
+        <tr>
+          <td>Paulo</td>
+          <td><span class="chip" style="background:#8250df">Fora do horário</span></td>
+          <td>4</td>
+          <td>10h24</td>
+          <td>primeira resposta em 624 min (limite: 60 min), chegou fora do horário e só foi atendido depois</td>
+        </tr>
+        <tr>
+          <td>Lúcia</td>
+          <td><span class="chip" style="background:#0969da">Resposta lenta</span></td>
+          <td>4</td>
+          <td>3h35</td>
+          <td>primeira resposta em 215 min (limite: 60 min)</td>
+        </tr>
+        <tr>
+          <td>Beatriz</td>
+          <td><span class="chip" style="background:#57606a">Em aberto</span></td>
+          <td>4</td>
+          <td>4 min</td>
+          <td>—</td>
+        </tr>
+    </table>
+  </section>
+
+  <footer>Gerado pelo Funil Furado · classificação por regras auditáveis, sem IA ·
+  rode de novo depois de chamar a lista de volta e compare os números</footer>
+</main>
+</body>
+</html>

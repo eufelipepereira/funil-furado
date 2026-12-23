@@ -1,0 +1,203 @@
+{
+  "loja": "Loja da Ana",
+  "origem": "examples/conversas",
+  "referencia": "2026-12-23T15:18:00",
+  "configuracao": {
+    "ticket_medio": 80.0,
+    "limite_resposta_min": 60.0,
+    "horario_comercial": [
+      8,
+      18
+    ],
+    "conversao_assumida": 0.3
+  },
+  "resumo": {
+    "total_conversas": 8,
+    "por_categoria": {
+      "venda_fechada": 1,
+      "cliente_sem_resposta": 2,
+      "objecao_abandonada": 1,
+      "orcamento_sem_followup": 1,
+      "fora_do_horario": 1,
+      "resposta_lenta": 1,
+      "em_aberto": 1
+    },
+    "vazamentos": 6,
+    "percentual_sem_resposta": 25.0,
+    "tempo_medio_primeira_resposta_min": 123.9,
+    "tempo_mediano_primeira_resposta_min": 8.0,
+    "valor_vazado_bruto_estimado": 480.0,
+    "valor_vazado_estimado": 144.0,
+    "observacao": "Estimativa: vazamentos x ticket médio x taxa de conversão assumida. Não é receita comprovada."
+  },
+  "recuperacao": [
+    {
+      "cliente": "Fernanda",
+      "status": "cliente_sem_resposta",
+      "sinais": [
+        "última mensagem do cliente sem resposta",
+        "pediu Pix"
+      ],
+      "ultima_mensagem": "É minha! Me passa a chave Pix que já pago agora.",
+      "parou": "há 5h",
+      "pontos_intencao": 5
+    },
+    {
+      "cliente": "Carlos",
+      "status": "cliente_sem_resposta",
+      "sinais": [
+        "loja nunca respondeu",
+        "perguntou preço"
+      ],
+      "ultima_mensagem": "Alguém aí? Queria saber o preço e se tem no GG.",
+      "parou": "há 2 dias",
+      "pontos_intencao": 4
+    },
+    {
+      "cliente": "Maria",
+      "status": "objecao_abandonada",
+      "sinais": [
+        "objeção sem contorno da loja",
+        "preço enviado e conversa morreu sem follow-up",
+        "perguntou preço"
+      ],
+      "ultima_mensagem": "Nossa, tá caro pra mim agora. Vou pensar e depois eu vejo.",
+      "parou": "há 1 dia",
+      "pontos_intencao": 3
+    },
+    {
+      "cliente": "Beatriz",
+      "status": "em_aberto",
+      "sinais": [],
+      "ultima_mensagem": "A verde é linda. Tem no tamanho G?",
+      "parou": "há 1 min",
+      "pontos_intencao": 0
+    },
+    {
+      "cliente": "Lúcia",
+      "status": "resposta_lenta",
+      "sinais": [
+        "primeira resposta em 215 min (limite: 60 min)"
+      ],
+      "ultima_mensagem": "Ótimo, obrigada! Vou passar aí amanhã.",
+      "parou": "há 1h",
+      "pontos_intencao": 0
+    },
+    {
+      "cliente": "Paulo",
+      "status": "fora_do_horario",
+      "sinais": [
+        "primeira resposta em 624 min (limite: 60 min)",
+        "chegou fora do horário e só foi atendido depois"
+      ],
+      "ultima_mensagem": "Beleza, passo aí hoje pra provar então.",
+      "parou": "há 5h",
+      "pontos_intencao": 0
+    },
+    {
+      "cliente": "Roberto",
+      "status": "orcamento_sem_followup",
+      "sinais": [
+        "preço enviado e conversa morreu sem follow-up"
+      ],
+      "ultima_mensagem": "Boa tarde, vocês têm calça jeans masculina 42?",
+      "parou": "há 3 dias",
+      "pontos_intencao": 0
+    }
+  ],
+  "conversas": [
+    {
+      "arquivo": "01-juliana-venda-fechada.txt",
+      "cliente": "Juliana",
+      "status": "venda_fechada",
+      "sinais": [
+        "sinal de venda fechada",
+        "pediu Pix",
+        "perguntou de entrega/endereço"
+      ],
+      "mensagens": 8,
+      "primeira_resposta_min": 3.0,
+      "ultima_mensagem_em": "2026-12-22T10:24:00"
+    },
+    {
+      "arquivo": "02-carlos-sem-resposta.txt",
+      "cliente": "Carlos",
+      "status": "cliente_sem_resposta",
+      "sinais": [
+        "loja nunca respondeu",
+        "perguntou preço"
+      ],
+      "mensagens": 2,
+      "primeira_resposta_min": null,
+      "ultima_mensagem_em": "2026-12-21T15:12:00"
+    },
+    {
+      "arquivo": "03-fernanda-pediu-pix.txt",
+      "cliente": "Fernanda",
+      "status": "cliente_sem_resposta",
+      "sinais": [
+        "última mensagem do cliente sem resposta",
+        "pediu Pix"
+      ],
+      "mensagens": 3,
+      "primeira_resposta_min": 5.0,
+      "ultima_mensagem_em": "2026-12-23T09:22:00"
+    },
+    {
+      "arquivo": "04-roberto-orcamento-sem-followup.txt",
+      "cliente": "Roberto",
+      "status": "orcamento_sem_followup",
+      "sinais": [
+        "preço enviado e conversa morreu sem follow-up"
+      ],
+      "mensagens": 3,
+      "primeira_resposta_min": 8.0,
+      "ultima_mensagem_em": "2026-12-20T14:40:00"
+    },
+    {
+      "arquivo": "05-maria-objecao-abandonada.txt",
+      "cliente": "Maria",
+      "status": "objecao_abandonada",
+      "sinais": [
+        "objeção sem contorno da loja",
+        "preço enviado e conversa morreu sem follow-up",
+        "perguntou preço"
+      ],
+      "mensagens": 4,
+      "primeira_resposta_min": 8.6,
+      "ultima_mensagem_em": "2026-12-21T16:20:30"
+    },
+    {
+      "arquivo": "06-paulo-fora-do-horario.txt",
+      "cliente": "Paulo",
+      "status": "fora_do_horario",
+      "sinais": [
+        "primeira resposta em 624 min (limite: 60 min)",
+        "chegou fora do horário e só foi atendido depois"
+      ],
+      "mensagens": 4,
+      "primeira_resposta_min": 624.0,
+      "ultima_mensagem_em": "2026-12-23T09:22:00"
+    },
+    {
+      "arquivo": "07-lucia-resposta-lenta.txt",
+      "cliente": "Lúcia",
+      "status": "resposta_lenta",
+      "sinais": [
+        "primeira resposta em 215 min (limite: 60 min)"
+      ],
+      "mensagens": 4,
+      "primeira_resposta_min": 215.0,
+      "ultima_mensagem_em": "2026-12-23T13:42:00"
+    },
+    {
+      "arquivo": "08-beatriz-em-aberto.txt",
+      "cliente": "Beatriz",
+      "status": "em_aberto",
+      "sinais": [],
+      "mensagens": 4,
+      "primeira_resposta_min": 4.0,
+      "ultima_mensagem_em": "2026-12-23T15:18:00"
+    }
+  ]
+}
