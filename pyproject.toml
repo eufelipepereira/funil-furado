@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "funil-furado"
+version = "0.1.0"
+description = "Descobre por onde as vendas escapam do teu WhatsApp: audita conversas exportadas e mostra os vazamentos. 100% local, sem dependências."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Felipe Pereira" }]
+dependencies = []
+keywords = ["whatsapp", "vendas", "auditoria", "pt-br", "small-business"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: Portuguese (Brazilian)",
+]
+
+[project.scripts]
+funil = "funil_furado.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
