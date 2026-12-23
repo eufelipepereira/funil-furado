@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Instalar o Funil Furado
+        run: pip install -e .
+      - name: Rodar os testes
+        run: python -m unittest discover -s tests -v
+      - name: Analisar as conversas de exemplo
+        run: >-
+          funil analisar examples/conversas --loja "Loja da Ana"
+          --ticket 80 --html reports/relatorio.html --json reports/relatorio.json
+      - name: Guardar o relatório
+        uses: actions/upload-artifact@v4
+        with:
+          name: relatorio-funil-furado
+          path: reports/
